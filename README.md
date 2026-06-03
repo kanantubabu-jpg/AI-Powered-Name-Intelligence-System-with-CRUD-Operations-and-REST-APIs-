@@ -209,7 +209,7 @@ SQLite is used as the primary database for storing:
 
 Komera Anantu Babu
 
-* GitHub: https://github.com/babu12yn-alt
+* GitHub: https://github.com/kanantubabu-jpg
 * LinkedIn: https://www.linkedin.com/in/komeraanantu-babu
 
 ---
