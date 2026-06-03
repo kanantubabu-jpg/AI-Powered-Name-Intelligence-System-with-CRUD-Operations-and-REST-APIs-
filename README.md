@@ -1,24 +1,65 @@
-# AI-Powered Name Intelligence System with CRUD Operations and REST APIs
-
-Project structure:
-
-
-Run `python app.py` to start the Flask application.
 # AI-Powered Name Intelligence System
 
-## Project Overview
+## Overview
 
-This application is a complete professional full-stack web system built with Python, Flask, SQLite, REST APIs, machine learning, Bootstrap 5, and Chart.js.
-It manages user records, predicts gender from names with a trained ML model, integrates nationality predictions via Nationalize.io, tracks rename history, and provides export and dashboard analytics.
+AI-Powered Name Intelligence System is a full-stack web application developed using Python, Flask, Machine Learning, Scikit-Learn, REST APIs, SQLite, Bootstrap, and Chart.js. The project combines user management with AI-powered predictions to provide intelligent insights from names.
 
-## Folder Structure
+The system enables users to perform CRUD operations, predict gender using a trained machine learning model, predict nationality through API integration, visualize analytics through interactive dashboards, and export user data efficiently.
 
-```
+---
+
+## Features
+
+* User Management (Create, Read, Update, Delete)
+* Gender Prediction using Machine Learning
+* Nationality Prediction via API Integration
+* REST API Endpoints
+* Dashboard Analytics and Data Visualization
+* Interactive Charts using Chart.js
+* Search and Pagination
+* Rename History Tracking
+* SQLite Database Integration
+* Responsive Bootstrap User Interface
+* Export Data to Excel and PDF
+* Dark Mode Support
+
+---
+
+## Technologies Used
+
+### Backend
+
+* Python
+* Flask
+* SQLite
+* REST APIs
+
+### Machine Learning
+
+* Scikit-Learn
+* Pandas
+* NumPy
+
+### Frontend
+
+* HTML5
+* CSS3
+* Bootstrap 5
+* JavaScript
+* Chart.js
+
+---
+
+## Project Structure
+
+```text
 AI-Name-Intelligence-System/
+│
 ├── app.py
 ├── config.py
 ├── requirements.txt
 ├── README.md
+│
 ├── models/
 ├── api/
 ├── services/
@@ -30,56 +71,149 @@ AI-Name-Intelligence-System/
 └── users.db
 ```
 
-## Features
-
-- User management: add, view, edit, delete, search, and pagination.
-- Machine learning gender prediction with a trained Scikit-Learn model.
-- Nationality prediction via Nationalize.io.
-- Rename history tracking with timestamps.
-- Dashboard analytics with charts: gender, nationality, and user growth.
-- REST API endpoints for user CRUD operations.
-- Export users to Excel and PDF.
-- Dark mode toggle and responsive Bootstrap interface.
-
 ## Installation
 
-1. Create a Python environment:
-	```bash
-	python -m venv venv
-	.\venv\Scripts\activate
-	```
-2. Install dependencies:
-	```bash
-	pip install -r requirements.txt
-	```
-3. Run the app:
-	```bash
-	python app.py
-	```
+### Clone Repository
 
-## API Documentation
+```bash
+git clone https://github.com/your-username/AI-Name-Intelligence-System.git
+cd AI-Name-Intelligence-System
+```
 
-Base URL: `http://127.0.0.1:5000`
+### Create Virtual Environment
 
-- `GET /api/users` - List all users.
-- `GET /api/users/<id>` - Get a single user.
-- `POST /api/users` - Create a user. JSON body: `{ "name": "Alice" }`
-- `PUT /api/users/<id>` - Update a user. JSON body: `{ "name": "Alicia" }`
-- `DELETE /api/users/<id>` - Delete a user.
+```bash
+python -m venv venv
+```
 
-## Running the ML Training Script
+### Activate Virtual Environment
 
-Train the gender prediction model:
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Linux/Mac:
+
+```bash
+source venv/bin/activate
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run Application
+
+```bash
+python app.py
+```
+
+Application runs at:
+
+```text
+http://127.0.0.1:5000
+```
+
+---
+
+## API Endpoints
+
+### Get All Users
+
+```http
+GET /api/users
+```
+
+### Get User By ID
+
+```http
+GET /api/users/<id>
+```
+
+### Create User
+
+```http
+POST /api/users
+```
+
+Example Request:
+
+```json
+{
+  "name": "Alice"
+}
+```
+
+### Update User
+
+```http
+PUT /api/users/<id>
+```
+
+### Delete User
+
+```http
+DELETE /api/users/<id>
+```
+
+---
+
+## Machine Learning Model
+
+The application uses a trained Scikit-Learn model to predict gender based on user names. The model can be retrained using:
+
 ```bash
 python ml/train_gender.py
 ```
 
-## Notes
+---
 
-- The app uses `database/users.db` for SQLite storage.
-- The admin login uses environment variables `ADMIN_USERNAME` and `ADMIN_PASSWORD` or defaults to `admin` / `Admin@123`.
-- Exports are saved to the `exports/` folder.
+## Dashboard Analytics
+
+The dashboard provides:
+
+* Gender Distribution Analysis
+* Nationality Statistics
+* User Growth Trends
+* Interactive Visual Charts
+
+---
+
+## Database
+
+SQLite is used as the primary database for storing:
+
+* User Records
+* Prediction Results
+* Rename History
+* Analytics Data
+
+---
+
+## Future Enhancements
+
+* JWT Authentication
+* User Login System
+* Cloud Database Support
+* Docker Deployment
+* Advanced AI Models
+* Multi-language Support
+
+---
+
+## Author
+
+Komera Anantu Babu
+
+* GitHub: https://github.com/babu12yn-alt
+* LinkedIn: https://www.linkedin.com/in/komeraanantu-babu
+
+---
 
 ## License
 
-This project is provided as a demonstration full-stack application.
+This project is created for educational, learning, and portfolio purposes.
