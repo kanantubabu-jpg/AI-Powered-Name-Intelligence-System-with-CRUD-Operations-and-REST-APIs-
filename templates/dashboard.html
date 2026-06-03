@@ -1,0 +1,96 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row g-4">
+    <div class="col-12 col-xl-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title">Total Users</h5>
+                <p class="display-6 mb-0">{{ total_users }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-xl-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title">Male Users</h5>
+                <p class="display-6 mb-0">{{ male_users }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-xl-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title">Female Users</h5>
+                <p class="display-6 mb-0">{{ female_users }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="card-title mb-0">Gender Distribution</h5>
+                </div>
+                <canvas id="genderChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="card-title mb-0">Nationality Distribution</h5>
+                </div>
+                <canvas id="nationalityChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-12">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="card-title mb-0">User Growth (Past 7 Days)</h5>
+                </div>
+                <canvas id="growthChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title mb-3">Recent Users</h5>
+                <ul class="list-group list-group-flush">
+                    {% for user in recent_users %}
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        {{ user.name }}
+                        <span class="badge bg-primary rounded-pill">{{ user.created_at.strftime('%b %d') }}</span>
+                    </li>
+                    {% else %}
+                    <li class="list-group-item text-muted">No recent users available.</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title mb-3">Recent Name Changes</h5>
+                <ul class="list-group list-group-flush">
+                    {% for item in recent_history %}
+                    <li class="list-group-item">
+                        <strong>{{ item.old_name }}</strong> → <strong>{{ item.new_name }}</strong>
+                        <div class="small text-muted">{{ item.changed_at.strftime('%Y-%m-%d %H:%M') }}</div>
+                    </li>
+                    {% else %}
+                    <li class="list-group-item text-muted">No changes observed yet.</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script id="dashboard-data" type="application/json">{{ chart_data | tojson }}</script>
+{% endblock %}

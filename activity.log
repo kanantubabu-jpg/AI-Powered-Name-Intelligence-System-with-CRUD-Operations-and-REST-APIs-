@@ -1,0 +1,348 @@
+2026-06-02 15:19:01,498 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-02 15:19:01,499 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-02 15:19:01,501 - INFO -  * Restarting with stat
+2026-06-02 15:19:07,941 - WARNING -  * Debugger is active!
+2026-06-02 15:19:07,966 - INFO -  * Debugger PIN: 113-691-633
+2026-06-02 15:44:55,114 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-02 15:44:55,114 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-02 15:44:55,116 - INFO -  * Restarting with stat
+2026-06-02 15:44:58,901 - WARNING -  * Debugger is active!
+2026-06-02 15:44:58,913 - INFO -  * Debugger PIN: 113-691-633
+2026-06-02 15:51:10,226 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-02 15:51:10,226 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-02 15:51:10,228 - INFO -  * Restarting with stat
+2026-06-02 15:51:13,431 - WARNING -  * Debugger is active!
+2026-06-02 15:51:13,438 - INFO -  * Debugger PIN: 113-691-633
+2026-06-02 15:52:40,649 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-02 15:52:40,649 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-02 15:52:40,650 - INFO -  * Restarting with stat
+2026-06-02 15:52:43,723 - WARNING -  * Debugger is active!
+2026-06-02 15:52:43,731 - INFO -  * Debugger PIN: 113-691-633
+2026-06-02 15:53:27,809 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-02 15:53:27,809 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-02 15:53:27,810 - INFO -  * Restarting with stat
+2026-06-02 15:53:31,651 - WARNING -  * Debugger is active!
+2026-06-02 15:53:31,663 - INFO -  * Debugger PIN: 113-691-633
+2026-06-02 15:55:05,232 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-02 15:55:05,232 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-02 15:55:05,234 - INFO -  * Restarting with stat
+2026-06-02 15:55:08,533 - WARNING -  * Debugger is active!
+2026-06-02 15:55:08,541 - INFO -  * Debugger PIN: 113-691-633
+2026-06-03 10:09:49,310 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-03 10:09:49,311 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-03 10:09:49,314 - INFO -  * Restarting with stat
+2026-06-03 10:09:53,353 - WARNING -  * Debugger is active!
+2026-06-03 10:09:53,367 - INFO -  * Debugger PIN: 126-010-899
+2026-06-03 10:11:26,325 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-03 10:11:26,325 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-03 10:11:26,327 - INFO -  * Restarting with stat
+2026-06-03 10:11:30,153 - WARNING -  * Debugger is active!
+2026-06-03 10:11:30,165 - INFO -  * Debugger PIN: 126-010-899
+2026-06-03 10:14:57,461 - INFO - 127.0.0.1 - - [03/Jun/2026 10:14:57] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-03 10:14:57,480 - INFO - 127.0.0.1 - - [03/Jun/2026 10:14:57] "[32mGET /users HTTP/1.1[0m" 302 -
+2026-06-03 10:14:57,519 - INFO - 127.0.0.1 - - [03/Jun/2026 10:14:57] "GET /login HTTP/1.1" 200 -
+2026-06-03 10:14:58,089 - INFO - 127.0.0.1 - - [03/Jun/2026 10:14:58] "GET /static/js/dashboard.js HTTP/1.1" 200 -
+2026-06-03 10:14:58,098 - INFO - 127.0.0.1 - - [03/Jun/2026 10:14:58] "GET /static/js/script.js HTTP/1.1" 200 -
+2026-06-03 10:14:58,102 - INFO - 127.0.0.1 - - [03/Jun/2026 10:14:58] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-03 10:14:58,475 - INFO - 127.0.0.1 - - [03/Jun/2026 10:14:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-03 10:15:14,858 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:14] "POST /login HTTP/1.1" 200 -
+2026-06-03 10:15:14,875 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:15:14,884 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:14] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:14,889 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:14] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:21,137 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:21] "[32mGET /users/add HTTP/1.1[0m" 302 -
+2026-06-03 10:15:21,151 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:21] "GET /login HTTP/1.1" 200 -
+2026-06-03 10:15:21,164 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:15:21,167 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:21] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:21,177 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:21] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:23,062 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:23] "[32mGET /users HTTP/1.1[0m" 302 -
+2026-06-03 10:15:23,081 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:23] "GET /login HTTP/1.1" 200 -
+2026-06-03 10:15:23,096 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:15:23,120 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:23] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:23,130 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:23] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:24,748 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:24] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2026-06-03 10:15:24,758 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:24] "GET /login HTTP/1.1" 200 -
+2026-06-03 10:15:24,777 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:15:24,787 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:24] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:24,789 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:24] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:26,978 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:26] "[32mGET /export/pdf HTTP/1.1[0m" 302 -
+2026-06-03 10:15:26,992 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:26] "GET /login HTTP/1.1" 200 -
+2026-06-03 10:15:27,017 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:15:27,026 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:27] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:27,031 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:27] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:28,221 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:28] "GET /login HTTP/1.1" 200 -
+2026-06-03 10:15:28,243 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:15:28,251 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:28] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:28,275 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:28] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:44,469 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:44] "POST /login HTTP/1.1" 200 -
+2026-06-03 10:15:44,482 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:15:44,494 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:44] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:44,495 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:44] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:51,309 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:51] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2026-06-03 10:15:51,326 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:51] "GET /login HTTP/1.1" 200 -
+2026-06-03 10:15:51,351 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:15:51,452 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:51] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:51,460 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:51] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:56,660 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:56] "POST /login HTTP/1.1" 200 -
+2026-06-03 10:15:56,679 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:15:56,689 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:56] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:56,696 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:56] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:58,915 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:58] "[32mGET /users HTTP/1.1[0m" 302 -
+2026-06-03 10:15:58,930 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:58] "GET /login HTTP/1.1" 200 -
+2026-06-03 10:15:58,941 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:15:58,951 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:58] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:15:58,965 - INFO - 127.0.0.1 - - [03/Jun/2026 10:15:58] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:16:01,838 - INFO - 127.0.0.1 - - [03/Jun/2026 10:16:01] "[32mGET /history HTTP/1.1[0m" 302 -
+2026-06-03 10:16:01,854 - INFO - 127.0.0.1 - - [03/Jun/2026 10:16:01] "GET /login HTTP/1.1" 200 -
+2026-06-03 10:16:01,882 - INFO - 127.0.0.1 - - [03/Jun/2026 10:16:01] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:16:01,886 - INFO - 127.0.0.1 - - [03/Jun/2026 10:16:01] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:16:01,891 - INFO - 127.0.0.1 - - [03/Jun/2026 10:16:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:16:03,434 - INFO - 127.0.0.1 - - [03/Jun/2026 10:16:03] "[32mGET /export/excel HTTP/1.1[0m" 302 -
+2026-06-03 10:16:03,465 - INFO - 127.0.0.1 - - [03/Jun/2026 10:16:03] "GET /login HTTP/1.1" 200 -
+2026-06-03 10:16:03,484 - INFO - 127.0.0.1 - - [03/Jun/2026 10:16:03] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:16:03,490 - INFO - 127.0.0.1 - - [03/Jun/2026 10:16:03] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:16:03,499 - INFO - 127.0.0.1 - - [03/Jun/2026 10:16:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:17:07,763 - INFO -  * Detected change in 'C:\\Users\\BABU\\Desktop\\AI-Powered Name Intelligence System with CRUD Operations and REST APIs\\api\\routes.py', reloading
+2026-06-03 10:17:07,891 - INFO -  * Detected change in 'C:\\Users\\BABU\\Desktop\\AI-Powered Name Intelligence System with CRUD Operations and REST APIs\\api\\routes.py', reloading
+2026-06-03 10:17:08,445 - INFO -  * Restarting with stat
+2026-06-03 10:17:08,517 - INFO -  * Restarting with stat
+2026-06-03 10:26:52,953 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-03 10:26:52,953 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-03 10:26:52,955 - INFO -  * Restarting with stat
+2026-06-03 10:26:57,371 - WARNING -  * Debugger is active!
+2026-06-03 10:26:57,381 - INFO -  * Debugger PIN: 126-010-899
+2026-06-03 10:27:15,320 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:15] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-03 10:27:15,463 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:15] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:27:16,635 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:16] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:27:16,648 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:27:16,677 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:16] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:27:16,874 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:16] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-03 10:27:21,512 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:21] "GET /users/add HTTP/1.1" 200 -
+2026-06-03 10:27:21,526 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:27:21,530 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:21] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:27:21,535 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:21] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:27:29,069 - INFO - User added: Komera Anantu Babu (Female/India)
+2026-06-03 10:27:29,073 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:29] "[32mPOST /users/add HTTP/1.1[0m" 302 -
+2026-06-03 10:27:29,094 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:29] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:27:29,125 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:27:29,139 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:29] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:27:29,158 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:29] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:27:45,142 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:45] "GET /users/edit/1 HTTP/1.1" 200 -
+2026-06-03 10:27:45,157 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:27:45,160 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:45] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:27:45,168 - INFO - 127.0.0.1 - - [03/Jun/2026 10:27:45] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:03,615 - INFO - User updated: 1 without name change
+2026-06-03 10:28:03,659 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:03] "[32mPOST /users/edit/1 HTTP/1.1[0m" 302 -
+2026-06-03 10:28:03,672 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:03] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:28:03,693 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:28:03,695 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:03] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:03,700 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:03] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:11,065 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:11] "GET /users/edit/1 HTTP/1.1" 200 -
+2026-06-03 10:28:11,087 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:28:11,089 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:11] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:11,100 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:11] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:17,692 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:17] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:28:17,727 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:28:17,789 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:17] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:17,808 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:17] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:22,619 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:22] "GET /users/add HTTP/1.1" 200 -
+2026-06-03 10:28:22,641 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:28:22,649 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:22] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:22,653 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:22] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:28,076 - INFO - User added: gopi (Male/India)
+2026-06-03 10:28:28,077 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:28] "[32mPOST /users/add HTTP/1.1[0m" 302 -
+2026-06-03 10:28:29,413 - INFO - User added: gopi (Male/India)
+2026-06-03 10:28:29,415 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:29] "[32mPOST /users/add HTTP/1.1[0m" 302 -
+2026-06-03 10:28:29,430 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:29] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:28:29,545 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:28:29,607 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:29] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:29,668 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:29] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:32,623 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:32] "GET /users/add HTTP/1.1" 200 -
+2026-06-03 10:28:32,650 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:28:32,661 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:32] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:32,678 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:32] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:42,383 - INFO - User added: durga (Female/India)
+2026-06-03 10:28:42,385 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:42] "[32mPOST /users/add HTTP/1.1[0m" 302 -
+2026-06-03 10:28:42,402 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:42] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:28:42,442 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:28:42,478 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:42] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:42,484 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:42] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:43,797 - INFO - User added: durga (Female/India)
+2026-06-03 10:28:43,798 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:43] "[32mPOST /users/add HTTP/1.1[0m" 302 -
+2026-06-03 10:28:45,464 - INFO - User deleted: gopi (2)
+2026-06-03 10:28:45,466 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:45] "[32mGET /users/delete/2 HTTP/1.1[0m" 302 -
+2026-06-03 10:28:45,478 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:45] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:28:45,499 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:28:45,500 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:45] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:45,509 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:45] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:48,206 - INFO - User deleted: durga (5)
+2026-06-03 10:28:48,207 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:48] "[32mGET /users/delete/5 HTTP/1.1[0m" 302 -
+2026-06-03 10:28:48,217 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:48] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:28:48,231 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:28:48,236 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:48] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:28:48,240 - INFO - 127.0.0.1 - - [03/Jun/2026 10:28:48] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:29:05,324 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:05] "GET /history HTTP/1.1" 200 -
+2026-06-03 10:29:05,341 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:29:05,360 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:05] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:29:05,373 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:05] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:29:07,418 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:07] "GET /users/add HTTP/1.1" 200 -
+2026-06-03 10:29:07,443 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:29:07,467 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:07] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:29:07,481 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:07] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:29:08,613 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:08] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:29:08,636 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:29:08,662 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:08] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:29:08,670 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:08] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:29:10,958 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:10] "GET /export/excel HTTP/1.1" 200 -
+2026-06-03 10:29:13,018 - INFO - 127.0.0.1 - - [03/Jun/2026 10:29:13] "GET /export/pdf HTTP/1.1" 200 -
+2026-06-03 10:31:05,038 - INFO -  * Detected change in 'C:\\Users\\BABU\\Desktop\\AI-Powered Name Intelligence System with CRUD Operations and REST APIs\\api\\routes.py', reloading
+2026-06-03 10:31:05,498 - INFO -  * Restarting with stat
+2026-06-03 10:31:10,495 - WARNING -  * Debugger is active!
+2026-06-03 10:31:10,510 - INFO -  * Debugger PIN: 126-010-899
+2026-06-03 10:31:22,568 - INFO -  * Detected change in 'C:\\Users\\BABU\\Desktop\\AI-Powered Name Intelligence System with CRUD Operations and REST APIs\\api\\routes.py', reloading
+2026-06-03 10:31:22,896 - INFO -  * Restarting with stat
+2026-06-03 10:31:27,151 - WARNING -  * Debugger is active!
+2026-06-03 10:31:27,164 - INFO -  * Debugger PIN: 126-010-899
+2026-06-03 10:31:50,788 - INFO - 127.0.0.1 - - [03/Jun/2026 10:31:50] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:31:51,165 - INFO - 127.0.0.1 - - [03/Jun/2026 10:31:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:31:51,210 - INFO - 127.0.0.1 - - [03/Jun/2026 10:31:51] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:31:51,224 - INFO - 127.0.0.1 - - [03/Jun/2026 10:31:51] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:31:52,743 - INFO - 127.0.0.1 - - [03/Jun/2026 10:31:52] "GET /users/edit/3 HTTP/1.1" 200 -
+2026-06-03 10:31:52,755 - INFO - 127.0.0.1 - - [03/Jun/2026 10:31:52] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:31:52,763 - INFO - 127.0.0.1 - - [03/Jun/2026 10:31:52] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:31:52,766 - INFO - 127.0.0.1 - - [03/Jun/2026 10:31:52] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:01,747 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:01] "[32mPOST /users/edit/3 HTTP/1.1[0m" 302 -
+2026-06-03 10:32:01,773 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:01] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:32:01,804 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:01,809 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:01] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:01,811 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:01] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:09,640 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:09] "GET /users/edit/4 HTTP/1.1" 200 -
+2026-06-03 10:32:09,655 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:09,671 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:09] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:09,673 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:09] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:14,775 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:14] "[32mPOST /users/edit/4 HTTP/1.1[0m" 302 -
+2026-06-03 10:32:14,801 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:14] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:32:14,837 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:14,910 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:14] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:14,929 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:14] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:20,805 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:20,843 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-03 10:32:27,530 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:27] "GET /users/edit/1 HTTP/1.1" 200 -
+2026-06-03 10:32:27,551 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:27] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:27,554 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:27,559 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:27] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:31,691 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:31] "[32mPOST /users/edit/1 HTTP/1.1[0m" 302 -
+2026-06-03 10:32:31,705 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:31] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:32:31,734 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:31,747 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:31] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:31,754 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:31] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:45,973 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:45] "GET /users/edit/3 HTTP/1.1" 200 -
+2026-06-03 10:32:45,987 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:45,993 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:45] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:46,001 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:46] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:49,946 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:49] "[32mPOST /users/edit/3 HTTP/1.1[0m" 302 -
+2026-06-03 10:32:49,966 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:49] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:32:49,989 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:49] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:49,990 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:49,995 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:49] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:53,285 - INFO - User deleted: durga (4)
+2026-06-03 10:32:53,286 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:53] "[32mGET /users/delete/4 HTTP/1.1[0m" 302 -
+2026-06-03 10:32:53,298 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:53] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:32:53,320 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:53,327 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:53] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:53,333 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:53] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:54,825 - INFO - User deleted: gopi (3)
+2026-06-03 10:32:54,827 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:54] "[32mGET /users/delete/3 HTTP/1.1[0m" 302 -
+2026-06-03 10:32:54,836 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:54] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:32:54,853 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:54] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:54,863 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:54] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:54,872 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:54] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:57,124 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:57] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:32:57,150 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:57] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:32:57,151 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:32:57,154 - INFO - 127.0.0.1 - - [03/Jun/2026 10:32:57] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:01,249 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:01] "GET /dashboard HTTP/1.1" 200 -
+2026-06-03 10:33:01,267 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:33:01,273 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:01] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:01,279 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:01] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:05,872 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:05] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:33:05,891 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:33:05,904 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:05] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:05,923 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:05] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:07,418 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:07] "GET /users/add HTTP/1.1" 200 -
+2026-06-03 10:33:07,432 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:33:07,443 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:07] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:07,445 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:07] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:16,902 - INFO - User added: Durga (Female/India)
+2026-06-03 10:33:16,904 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:16] "[32mPOST /users/add HTTP/1.1[0m" 302 -
+2026-06-03 10:33:16,918 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:16] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:33:16,941 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:33:16,948 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:16] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:16,962 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:16] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:20,352 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:20] "GET /users/edit/2 HTTP/1.1" 200 -
+2026-06-03 10:33:20,373 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:20] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:20,376 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:33:20,401 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:20] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:27,674 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:27] "[32mPOST /users/edit/2 HTTP/1.1[0m" 302 -
+2026-06-03 10:33:27,686 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:27] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:33:27,707 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:33:27,708 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:27] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:27,717 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:27] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:30,403 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:30] "GET /users/add HTTP/1.1" 200 -
+2026-06-03 10:33:30,438 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:33:30,445 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:30] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:30,463 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:30] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:35,715 - INFO - User added: Gopi (Male/India)
+2026-06-03 10:33:35,716 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:35] "[32mPOST /users/add HTTP/1.1[0m" 302 -
+2026-06-03 10:33:35,729 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:35] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:33:35,755 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:33:35,757 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:35] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:33:35,766 - INFO - 127.0.0.1 - - [03/Jun/2026 10:33:35] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:34:45,894 - INFO - 127.0.0.1 - - [03/Jun/2026 10:34:45] "GET /users/add HTTP/1.1" 200 -
+2026-06-03 10:34:45,921 - INFO - 127.0.0.1 - - [03/Jun/2026 10:34:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:34:45,929 - INFO - 127.0.0.1 - - [03/Jun/2026 10:34:45] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:34:45,930 - INFO - 127.0.0.1 - - [03/Jun/2026 10:34:45] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:34:53,745 - INFO - User added: Nani (Male/DZ)
+2026-06-03 10:34:53,753 - INFO - 127.0.0.1 - - [03/Jun/2026 10:34:53] "[32mPOST /users/add HTTP/1.1[0m" 302 -
+2026-06-03 10:34:53,778 - INFO - 127.0.0.1 - - [03/Jun/2026 10:34:53] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:34:53,821 - INFO - 127.0.0.1 - - [03/Jun/2026 10:34:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:34:53,874 - INFO - 127.0.0.1 - - [03/Jun/2026 10:34:53] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:34:53,877 - INFO - 127.0.0.1 - - [03/Jun/2026 10:34:53] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:05,582 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:05] "GET /users?search=Gopi HTTP/1.1" 200 -
+2026-06-03 10:35:05,616 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:35:05,641 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:05] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:05,646 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:05] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:10,957 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:10] "GET /users?search= HTTP/1.1" 200 -
+2026-06-03 10:35:10,987 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:35:10,990 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:10] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:11,001 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:11] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:13,327 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:13] "GET /dashboard HTTP/1.1" 200 -
+2026-06-03 10:35:13,363 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:13] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:35:13,393 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:13] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:13,397 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:13] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:25,480 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:25] "GET /users HTTP/1.1" 200 -
+2026-06-03 10:35:25,548 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:35:25,560 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:25] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:25,564 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:25] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:27,446 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:27] "GET /users/add HTTP/1.1" 200 -
+2026-06-03 10:35:27,537 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:35:27,551 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:27] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:27,583 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:27] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:33,391 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:33] "GET /history HTTP/1.1" 200 -
+2026-06-03 10:35:33,421 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:35:33,424 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:33] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:33,459 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:33] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:36,949 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:36] "GET /export/excel HTTP/1.1" 200 -
+2026-06-03 10:35:48,235 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:48] "GET /export/pdf HTTP/1.1" 200 -
+2026-06-03 10:35:56,792 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:56] "GET /dashboard HTTP/1.1" 200 -
+2026-06-03 10:35:56,806 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-03 10:35:56,835 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:56] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2026-06-03 10:35:56,836 - INFO - 127.0.0.1 - - [03/Jun/2026 10:35:56] "[36mGET /static/js/dashboard.js HTTP/1.1[0m" 304 -
