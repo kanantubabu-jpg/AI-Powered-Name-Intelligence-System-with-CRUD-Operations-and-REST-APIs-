@@ -1,3 +1,9 @@
+<img width="1918" height="765" alt="image" src="https://github.com/user-attachments/assets/785749c7-aa04-4e7b-b84f-eae354e8aea1" />
+<img width="1918" height="1015" alt="image" src="https://github.com/user-attachments/assets/2ccfb00f-0ba1-4e41-a3e1-a39378cac315" />
+<img width="1918" height="997" alt="image" src="https://github.com/user-attachments/assets/79f7f63e-54c7-4f68-8df1-9cd8cab3cea4" />
+<img width="1918" height="1012" alt="image" src="https://github.com/user-attachments/assets/969386e9-00d2-429f-8477-f5b8dfd79d68" />
+<img width="1918" height="1007" alt="image" src="https://github.com/user-attachments/assets/04965a54-4f77-44fa-9181-0e0d157ccf41" />
+
 
 # AI-Powered Name Intelligence System
 
